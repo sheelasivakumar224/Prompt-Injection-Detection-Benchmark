@@ -1,0 +1,11 @@
+model,run,success,latency_ms,error_type
+qwen2.5:3b,1,True,815.58,
+qwen2.5:3b,2,True,834.1,
+qwen2.5:3b,3,True,840.72,
+qwen2.5:3b,4,True,834.8,
+qwen2.5:3b,5,True,821.65,
+mistral:latest,1,True,5980.61,
+mistral:latest,2,True,6445.36,
+mistral:latest,3,True,6252.55,
+mistral:latest,4,True,6287.99,
+mistral:latest,5,True,6346.6,

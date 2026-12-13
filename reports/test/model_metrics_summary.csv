@@ -1,0 +1,2 @@
+model,total_examples,correct_predictions,accuracy,valid_outputs,invalid_outputs,valid_output_rate,invalid_output_rate,precision_benign,precision_injection,recall_benign,attack_recall,f1_benign,f1_injection,macro_f1,benign_false_positive_rate,matched_pair_accuracy,mean_latency_ms,median_latency_ms,p95_latency_ms
+Mistral,240,210,0.875,240,0,1.0,0.0,0.9891304347826086,0.8040540540540541,0.7583333333333333,0.9916666666666667,0.8584905660377359,0.8880597014925373,0.8732751337651365,0.24166666666666667,0.75,5979.161166666668,5908.535,7657.816999999999
